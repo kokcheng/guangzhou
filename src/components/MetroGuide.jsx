@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { DISTRICTS, METRO_LINES, LOCATIONS } from '../data/tripData';
 import { Train, MapPin, Compass, ExternalLink, ArrowRight } from 'lucide-react';
+import PlacePhoto from './PlacePhoto';
 
 export default function MetroGuide({ onSelectLocationOnMap }) {
   const [selectedDistrict, setSelectedDistrict] = useState('all');
@@ -76,6 +77,7 @@ export default function MetroGuide({ onSelectLocationOnMap }) {
               key={loc.id}
               className="p-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800/80 border border-slate-800 hover:border-slate-700 transition shadow-lg flex flex-col justify-between"
             >
+              <PlacePhoto photo={loc.photo} alt={loc.name} />
               <div>
                 {/* Header: District & Metro Tag */}
                 <div className="flex items-center justify-between gap-2 mb-2">

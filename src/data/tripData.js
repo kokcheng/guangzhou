@@ -85,7 +85,14 @@ export const LOCATIONS = [
     metro: 'Beijing Rd Station (Line 6)',
     district: 'Yuexiu District',
     category: 'Hotel',
-    desc: 'Base accommodation located on the vibrant Beijing Road Pedestrian Street.'
+    desc: 'Base accommodation located on the vibrant Beijing Road Pedestrian Street.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/20250222_Street_scene_of_Beijing_Road_03.jpg/960px-20250222_Street_scene_of_Beijing_Road_03.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:20250222_Street_scene_of_Beijing_Road_03.jpg',
+      credit: 'Windmemories',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-dafo',
@@ -94,7 +101,14 @@ export const LOCATIONS = [
     metro: 'Beijing Rd Station (Line 6)',
     district: 'Yuexiu District',
     category: 'Culture',
-    desc: 'Historic Buddhist temple famous for its glowing multi-tier gold illumination at night.'
+    desc: 'Historic Buddhist temple famous for its glowing multi-tier gold illumination at night.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Shanmen%2C_Guangzhou_Dafo_Temple.jpg/960px-Shanmen%2C_Guangzhou_Dafo_Temple.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Shanmen,_Guangzhou_Dafo_Temple.jpg',
+      credit: 'Huangdan2060',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+    }
   },
   {
     id: 'loc-chen-clan',
@@ -104,7 +118,14 @@ export const LOCATIONS = [
     district: 'Liwan District',
     category: 'Culture',
     desc: 'Masterpiece of traditional Lingnan architecture with exquisite wood & stone carvings.',
-    ticketTip: '10 RMB – WeChat advance booking recommended'
+    ticketTip: '10 RMB – WeChat advance booking recommended',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chen_Clan_Ancestral_Hall_2025.06_04.jpg/960px-Chen_Clan_Ancestral_Hall_2025.06_04.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chen_Clan_Ancestral_Hall_2025.06_04.jpg',
+      credit: 'Shujianyang',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-yongqing-fang',
@@ -113,7 +134,14 @@ export const LOCATIONS = [
     metro: 'Huangsha Station (Line 1) / Changshou Rd',
     district: 'Liwan District',
     category: 'Sightseeing',
-    desc: 'Revitalized historic district featuring arcade Qilou architecture & Bruce Lee ancestral home.'
+    desc: 'Revitalized historic district featuring arcade Qilou architecture & Bruce Lee ancestral home.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yongqingfang.jpg/960px-Yongqingfang.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yongqingfang.jpg',
+      credit: '钉钉',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-shamian',
@@ -122,7 +150,14 @@ export const LOCATIONS = [
     metro: 'Huangsha Station (Line 1) – 10 min walk',
     district: 'Liwan District',
     category: 'Sightseeing',
-    desc: 'Tranquil sandbar island filled with European colonial villas, bronze statues & shade trees.'
+    desc: 'Tranquil sandbar island filled with European colonial villas, bronze statues & shade trees.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Shamian_Island%2C_Guangzhou_%285929144006%29.jpg/960px-Shamian_Island%2C_Guangzhou_%285929144006%29.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Shamian_Island,_Guangzhou_(5929144006).jpg',
+      credit: 'Eduardo M. C.',
+      license: 'CC BY 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/2.0/'
+    }
   },
   {
     id: 'loc-cruise',
@@ -132,7 +167,14 @@ export const LOCATIONS = [
     district: 'Yuexiu District',
     category: 'Sightseeing',
     desc: 'Iconic river cruise offering panoramic night views of Guangzhou skyline and bridges.',
-    ticketTip: '80–150 RMB – buy ticket online or at pier'
+    ticketTip: '80–150 RMB – buy ticket online or at pier',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pearl_River_Night_Cruise.jpg/960px-Pearl_River_Night_Cruise.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pearl_River_Night_Cruise.jpg',
+      credit: 'Jps3 (talk)',
+      license: 'Public domain',
+      licenseUrl: 'https://commons.wikimedia.org/wiki/Commons:Licensing'
+    }
   },
   {
     id: 'loc-museum',
@@ -142,7 +184,14 @@ export const LOCATIONS = [
     district: 'Tianhe District',
     category: 'Culture',
     desc: 'Striking container-shaped museum showcasing Lingnan culture, ceramics & natural history.',
-    ticketTip: 'FREE – Must book 3–7 days ahead on WeChat!'
+    ticketTip: 'FREE – Must book 3–7 days ahead on WeChat!',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/53334088348_Guangdong_Museum_%28cropped%29.jpg/960px-53334088348_Guangdong_Museum_%28cropped%29.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:53334088348_Guangdong_Museum_(cropped).jpg',
+      credit: 'xiquinhosilva',
+      license: 'CC BY 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/2.0/'
+    }
   },
   {
     id: 'loc-huacheng',
@@ -151,7 +200,14 @@ export const LOCATIONS = [
     metro: 'Zhujiang New Town Station (Line 3/5)',
     district: 'Tianhe District',
     category: 'Sightseeing',
-    desc: 'City central plaza framed by Guangzhou Twin Towers, Guangdong Museum & Canton Tower views.'
+    desc: 'City central plaza framed by Guangzhou Twin Towers, Guangdong Museum & Canton Tower views.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Huacheng_Square_Guangzhou.jpg/960px-Huacheng_Square_Guangzhou.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Huacheng_Square_Guangzhou.jpg',
+      credit: 'Zhou Guanhuai',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+    }
   },
   {
     id: 'loc-opera',
@@ -160,7 +216,14 @@ export const LOCATIONS = [
     metro: 'Opera House Station (APM)',
     district: 'Tianhe District',
     category: 'Sightseeing',
-    desc: 'Futuristic twin-boulder landmark designed by Zaha Hadid. (Exterior photos)'
+    desc: 'Futuristic twin-boulder landmark designed by Zaha Hadid. (Exterior photos)',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Guangzhou_Opera_House%28Near%29.JPG/960px-Guangzhou_Opera_House%28Near%29.JPG',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Guangzhou_Opera_House(Near).JPG',
+      credit: 'Mr a',
+      license: 'CC BY 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/3.0/'
+    }
   },
   {
     id: 'loc-haixin',
@@ -169,7 +232,14 @@ export const LOCATIONS = [
     metro: 'Canton Tower Station (Line 3/APM)',
     district: 'Haizhu District',
     category: 'Sightseeing',
-    desc: 'World\'s widest curved pedestrian cable-stayed bridge spanning Pearl River.'
+    desc: 'World\'s widest curved pedestrian cable-stayed bridge spanning Pearl River.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Haixin_Bridge_%2820210630%29_Part_2.jpg/960px-Haixin_Bridge_%2820210630%29_Part_2.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Haixin_Bridge_(20210630)_Part_2.jpg',
+      credit: 'Nissangeniss',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-canton-tower',
@@ -179,7 +249,14 @@ export const LOCATIONS = [
     district: 'Haizhu District',
     category: 'Sightseeing',
     desc: 'Guangzhou\'s iconic 600m twist tower with observation decks & bubble tram.',
-    ticketTip: 'Optional ticket required for sky deck'
+    ticketTip: 'Optional ticket required for sky deck',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Canton_Tower_20241027.jpg/960px-Canton_Tower_20241027.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027.jpg',
+      credit: 'Tim Wu',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-yuexiu-park',
@@ -188,7 +265,14 @@ export const LOCATIONS = [
     metro: 'Yuexiu Park Station (Line 2)',
     district: 'Yuexiu District',
     category: 'Sightseeing',
-    desc: 'Guangzhou\'s largest urban park, home to the Five Rams Statue & Ming Dynasty city walls.'
+    desc: 'Guangzhou\'s largest urban park, home to the Five Rams Statue & Ming Dynasty city walls.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Yuexiu_Park_Main_Gate_20260518.jpg/960px-Yuexiu_Park_Main_Gate_20260518.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yuexiu_Park_Main_Gate_20260518.jpg',
+      credit: 'Cygz',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-sun-yatsen',
@@ -197,7 +281,14 @@ export const LOCATIONS = [
     metro: 'Memorial Hall Station (Line 2)',
     district: 'Yuexiu District',
     category: 'Culture',
-    desc: 'Octagonal blue-tiled dome hall built in memory of Dr. Sun Yat-sen.'
+    desc: 'Octagonal blue-tiled dome hall built in memory of Dr. Sun Yat-sen.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Guangzhou_Yuexiu_Zhongshan_Jinian_Tang_2024-09-19_14.55.41.jpg/960px-Guangzhou_Yuexiu_Zhongshan_Jinian_Tang_2024-09-19_14.55.41.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Guangzhou_Yuexiu_Zhongshan_Jinian_Tang_2024-09-19_14.55.41.jpg',
+      credit: '古海岸遗址',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-six-banyans',
@@ -206,7 +297,14 @@ export const LOCATIONS = [
     metro: 'Gongyuanqian Station (Line 1/2)',
     district: 'Yuexiu District',
     category: 'Culture',
-    desc: 'Ancient Buddhist temple featuring the 57m Six Harmonies Flower Pagoda.'
+    desc: 'Ancient Buddhist temple featuring the 57m Six Harmonies Flower Pagoda.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Temple_of_the_Six_Banyan_Trees_gate.jpg/960px-Temple_of_the_Six_Banyan_Trees_gate.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Temple_of_the_Six_Banyan_Trees_gate.jpg',
+      credit: 'Shujianyang',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+    }
   },
   {
     id: 'loc-wenming-rd',
@@ -215,7 +313,14 @@ export const LOCATIONS = [
     metro: 'Beijing Rd Station (Line 6)',
     district: 'Yuexiu District',
     category: 'Food',
-    desc: 'Guangzhou\'s premier dessert street – home to Baihua Sweet Soup & Dayang Herbal Coconut Soup.'
+    desc: 'Guangzhou\'s premier dessert street – home to Baihua Sweet Soup & Dayang Herbal Coconut Soup.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/20250222_Street_scene_of_Wenming_Road_04.jpg/960px-20250222_Street_scene_of_Wenming_Road_04.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:20250222_Street_scene_of_Wenming_Road_04.jpg',
+      credit: 'Windmemories',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-taikoo-hui',
@@ -224,7 +329,14 @@ export const LOCATIONS = [
     metro: 'Shipaiqiao Station (Line 3)',
     district: 'Tianhe District',
     category: 'Shopping',
-    desc: 'High-end luxury shopping complex with gourmet eateries and rooftop garden.'
+    desc: 'High-end luxury shopping complex with gourmet eateries and rooftop garden.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TAIKOO_HUI%2C_GUANGZHOU_%2831%29.jpg/960px-TAIKOO_HUI%2C_GUANGZHOU_%2831%29.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:TAIKOO_HUI,_GUANGZHOU_(31).jpg',
+      credit: 'Dinkun Chen',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   },
   {
     id: 'loc-grandview',
@@ -233,7 +345,14 @@ export const LOCATIONS = [
     metro: 'Tiyu Xilu Station (Line 1/3)',
     district: 'Tianhe District',
     category: 'Shopping',
-    desc: 'Massive shopping center featuring indoor ocean world, food courts & lifestyle brands.'
+    desc: 'Massive shopping center featuring indoor ocean world, food courts & lifestyle brands.',
+    photo: {
+      url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Grandview_Mall_20230520.jpg/960px-Grandview_Mall_20230520.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Grandview_Mall_20230520.jpg',
+      credit: 'Tim Wu',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    }
   }
 ];
 

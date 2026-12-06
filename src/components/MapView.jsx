@@ -3,6 +3,7 @@ import { MapContainer, TileLayer, Marker, Popup, Polyline, useMap } from 'react-
 import L from 'leaflet';
 import { LOCATIONS, DAYS_DATA, CATEGORY_ICONS } from '../data/tripData';
 import { MapPin, Navigation, ExternalLink, Train, Tag, Clock } from 'lucide-react';
+import PlacePhoto from './PlacePhoto';
 
 // Controller component to smoothly center map when selected item changes
 function MapCenterController({ centerCoords, zoomLevel }) {
@@ -150,6 +151,7 @@ export default function MapView({ activeDay, selectedLocation, onSelectLocation 
             >
               <Popup>
                 <div className="w-56 p-1 text-slate-100">
+                  <PlacePhoto photo={loc.photo} alt={loc.name} compact />
                   <div className="flex items-center gap-1.5 mb-1 text-[11px] font-semibold text-teal-400">
                     <Tag className="w-3 h-3" />
                     <span>{loc.district}</span>
