@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { DAYS_DATA, CATEGORY_ICONS, LOCATIONS } from '../data/tripData';
+import PlacePhoto from './PlacePhoto';
 import { 
   Check, MapPin, ExternalLink, AlertTriangle, Clock, Calendar, Sparkles,
   Footprints, Train, Car, Navigation, ChevronDown, ChevronUp, ArrowRight
@@ -261,6 +262,10 @@ export default function TimelineView({
                           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-3">
                             {act.notes}
                           </p>
+                        )}
+
+                        {matchedLocation?.photo && (
+                          <PlacePhoto photo={matchedLocation.photo} alt={matchedLocation.name} />
                         )}
 
                         {/* Location & Navigation Actions */}
